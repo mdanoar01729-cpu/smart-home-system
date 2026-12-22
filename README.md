@@ -5,7 +5,7 @@ ESP32 smart home with automatic water pump, light, door and fan control
 ESP32-based home automation using four sensors to control a water pump,
 light, door and fan.
 
-![Project setup](Smart Home  demonstration.jpg)
+![Project setup](project.jpg)
 
 ## Features
 - Pump turns on at 15 cm or more (low water) and off at 5 cm or less (full)
@@ -14,7 +14,7 @@ light, door and fan.
 - Fan turns on when motion is detected
 
 ## Block Diagram
-![Block diagram](Smart home Funtinal block.jpg)
+![Block diagram](block-diagram.png)
 
 ## Pin Connections
 | Component | ESP32 Pin |
